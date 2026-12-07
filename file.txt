@@ -1,3 +1,5 @@
 This is my community project initial setup
 This is about rainwater harvesting
 Adding new feature
+Adding registration feature
+
